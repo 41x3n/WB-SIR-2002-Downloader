@@ -1,0 +1,3 @@
+venv/
+data/all_polling_stations.csv
+data/district_rolls.csv
